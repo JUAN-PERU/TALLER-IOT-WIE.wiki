@@ -10,10 +10,12 @@ https://mega.nz/#F!pCpxARZD!d86eZoMKPNK756XJ7TXNBA
 CONTACTO DEL PONENTE:
 
 Facebook:   https://www.facebook.com/profile.php?id=100030857701392
+
 Instagram:  https://www.instagram.com/abantojuangutierrez/
 
 CONTACTO DE JIOT:
 
 Facebook:   https://www.facebook.com/JIoTPeru
+
 Instagram:  https://www.instagram.com/jiotperu/
 
